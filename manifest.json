@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "product": "GeoLibre",
+  "generated_at": "2026-12-29T17:47:22Z",
+  "max_mirrored_bytes": 104857600,
+  "release": {
+    "tag": "v3.17.0",
+    "name": "v3.17.0",
+    "published_at": "2026-12-29T16:51:41Z",
+    "github_url": "https://github.com/opengeos/GeoLibre/releases/tag/v3.17.0"
+  },
+  "artifacts": [
+    {
+      "name": "geolibre-android-arm.apk",
+      "size": 58404503,
+      "content_type": "application/vnd.android.package-archive",
+      "digest": "sha256:7d5564434223c2af479f209075754a3cca4d1f6e0e9bbd4aa1fb006ae79d3433",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/geolibre-android-arm.apk",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/geolibre-android-arm.apk"
+    },
+    {
+      "name": "geolibre-android-arm64.apk",
+      "size": 63037077,
+      "content_type": "application/vnd.android.package-archive",
+      "digest": "sha256:f8c9b2824c0d1f9476698182ba820c6dc081c1805677d0efab11579c00bad28d",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/geolibre-android-arm64.apk",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/geolibre-android-arm64.apk"
+    },
+    {
+      "name": "geolibre-android-x86.apk",
+      "size": 64642703,
+      "content_type": "application/vnd.android.package-archive",
+      "digest": "sha256:298f8ba937945783096c148767a11ac9fb3c137d21b7da266d73f106249a8b6d",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/geolibre-android-x86.apk",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/geolibre-android-x86.apk"
+    },
+    {
+      "name": "geolibre-android-x86_64.apk",
+      "size": 64429714,
+      "content_type": "application/vnd.android.package-archive",
+      "digest": "sha256:3eabc0e410f2f32d972f267039b11ce326b07f4627718f0a1a3725d10f692bb6",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/geolibre-android-x86_64.apk",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/geolibre-android-x86_64.apk"
+    },
+    {
+      "name": "geolibre-chrome-0.5.0.zip",
+      "size": 56191,
+      "content_type": "application/zip",
+      "digest": "sha256:f008c510a5d328c8a6d20a67bb1c0a52582faddfa4d274a30fec66889b6dbf61",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/geolibre-chrome-0.5.0.zip",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/geolibre-chrome-0.5.0.zip"
+    },
+    {
+      "name": "geolibre-desktop-3.17.0-arm64-portable.zip",
+      "size": 52317208,
+      "content_type": "application/zip",
+      "digest": "sha256:bd2f3d1e5b8274b6b34ecd7a6ee6faba5d2308266c3c684c111a1decde709bfe",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/geolibre-desktop-3.17.0-arm64-portable.zip",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/geolibre-desktop-3.17.0-arm64-portable.zip"
+    },
+    {
+      "name": "geolibre-desktop-3.17.0-x64-portable.zip",
+      "size": 52531755,
+      "content_type": "application/zip",
+      "digest": "sha256:96b286e3f01dbad6edf916c3f4e5050a9f82d888be2215ba5024f3ecd44440cc",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/geolibre-desktop-3.17.0-x64-portable.zip",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/geolibre-desktop-3.17.0-x64-portable.zip"
+    },
+    {
+      "name": "geolibre-desktop_darwin_aarch64",
+      "size": 58615312,
+      "content_type": "application/zip",
+      "digest": "sha256:24b7d3db8e7d731a6da43d1621b4671b835bf3a4e061df48796f43b84272919a",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/geolibre-desktop_darwin_aarch64",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/geolibre-desktop_darwin_aarch64"
+    },
+    {
+      "name": "geolibre-desktop_darwin_x64",
+      "size": 59451744,
+      "content_type": "application/zip",
+      "digest": "sha256:67936c4c87b713eac57471b97e99e716008860a3264b341ce7d3674b60f198e9",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/geolibre-desktop_darwin_x64",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/geolibre-desktop_darwin_x64"
+    },
+    {
+      "name": "geolibre-desktop_linux_x64",
+      "size": 62395096,
+      "content_type": "application/zip",
+      "digest": "sha256:6825d7fd6a4e52c059c3f863c9e5bbe50fabe95bc7d69f0db922a540708aaf3e",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/geolibre-desktop_linux_x64",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/geolibre-desktop_linux_x64"
+    },
+    {
+      "name": "geolibre-desktop_windows_arm64.exe",
+      "size": 57310720,
+      "content_type": "application/zip",
+      "digest": "sha256:942f83a856199a265414859de5c220905b70926720f5e7a9a793d72052d54dc6",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/geolibre-desktop_windows_arm64.exe",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/geolibre-desktop_windows_arm64.exe"
+    },
+    {
+      "name": "geolibre-desktop_windows_x64.exe",
+      "size": 58187264,
+      "content_type": "application/zip",
+      "digest": "sha256:dc130a880537d95fd07921f0d17f600650526ab01237d5a5826394996e9ab863",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/geolibre-desktop_windows_x64.exe",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/geolibre-desktop_windows_x64.exe"
+    },
+    {
+      "name": "GeoLibre.Desktop-3.17.0-1.x86_64.rpm",
+      "size": 54159918,
+      "content_type": "application/zip",
+      "digest": "sha256:37b233684948ad6eb3cba411f857b6bb699cff945bf10f2d36675469b9ec2299",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/GeoLibre.Desktop-3.17.0-1.x86_64.rpm",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop-3.17.0-1.x86_64.rpm"
+    },
+    {
+      "name": "GeoLibre.Desktop_3.17.0_aarch64.app.tar.gz",
+      "size": 53374929,
+      "content_type": "application/zip",
+      "digest": "sha256:ce50339e167af1ef1e0600b8b6fd6ed5dcb7a72ab62687e6e98a2dd16959385e",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/GeoLibre.Desktop_3.17.0_aarch64.app.tar.gz",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop_3.17.0_aarch64.app.tar.gz"
+    },
+    {
+      "name": "GeoLibre.Desktop_3.17.0_aarch64.dmg",
+      "size": 54334912,
+      "content_type": "application/zip",
+      "digest": "sha256:7791a4d2955e50f4f3ca019fbe054babaf357dd04709e329cc8d387ff6a7cc05",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/GeoLibre.Desktop_3.17.0_aarch64.dmg",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop_3.17.0_aarch64.dmg"
+    },
+    {
+      "name": "GeoLibre.Desktop_3.17.0_amd64.AppImage",
+      "size": 134015480,
+      "content_type": "application/vnd.appimage",
+      "digest": "sha256:1f83f121bd2b3153b25f405e848ebaaa17bcfd08c99a6218c0c298e7179c55aa",
+      "mirrored": false,
+      "download_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop_3.17.0_amd64.AppImage",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop_3.17.0_amd64.AppImage"
+    },
+    {
+      "name": "GeoLibre.Desktop_3.17.0_amd64.deb",
+      "size": 54145684,
+      "content_type": "application/zip",
+      "digest": "sha256:e23caed0d7218d6f589768f1344393ae6a8bbfa92084eef594f08f6e115f5245",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/GeoLibre.Desktop_3.17.0_amd64.deb",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop_3.17.0_amd64.deb"
+    },
+    {
+      "name": "GeoLibre.Desktop_3.17.0_arm64-setup.exe",
+      "size": 51160685,
+      "content_type": "application/zip",
+      "digest": "sha256:5db61e2a0a69e47e072f15f6ea1734dcec6dbd895a3193eadd39767c355d4243",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/GeoLibre.Desktop_3.17.0_arm64-setup.exe",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop_3.17.0_arm64-setup.exe"
+    },
+    {
+      "name": "GeoLibre.Desktop_3.17.0_x64-setup.exe",
+      "size": 51561659,
+      "content_type": "application/zip",
+      "digest": "sha256:6095c1ed599a43ff3fe7b7b1a9c96db7d98128b55825adbc815c33e44cbfd2a8",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/GeoLibre.Desktop_3.17.0_x64-setup.exe",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop_3.17.0_x64-setup.exe"
+    },
+    {
+      "name": "GeoLibre.Desktop_3.17.0_x64.app.tar.gz",
+      "size": 54213862,
+      "content_type": "application/zip",
+      "digest": "sha256:7eb0a490f4c604d06441298b9358d37fa885b117a642b549a938631b82c62813",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/GeoLibre.Desktop_3.17.0_x64.app.tar.gz",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop_3.17.0_x64.app.tar.gz"
+    },
+    {
+      "name": "GeoLibre.Desktop_3.17.0_x64.dmg",
+      "size": 55170391,
+      "content_type": "application/zip",
+      "digest": "sha256:1bd85141817c2186e62ace0804d27a8fecc3f3d4d623c37462aca3dffcc49523",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/GeoLibre.Desktop_3.17.0_x64.dmg",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop_3.17.0_x64.dmg"
+    },
+    {
+      "name": "GeoLibre.Desktop_3.17.0_x64_en-US.msi",
+      "size": 52951680,
+      "content_type": "application/zip",
+      "digest": "sha256:51b31f326f4adae6dfb98d3e40c20924d701547d0fd285cf4a08fba85ea31e1c",
+      "mirrored": true,
+      "download_url": "https://downloads.geolibre.app/artifacts/GeoLibre.Desktop_3.17.0_x64_en-US.msi",
+      "github_url": "https://github.com/opengeos/GeoLibre/releases/download/v3.17.0/GeoLibre.Desktop_3.17.0_x64_en-US.msi"
+    }
+  ],
+  "mirrored_bytes": 1132453007,
+  "mirrored_count": 21,
+  "github_only_count": 1
+}
